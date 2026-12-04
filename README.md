@@ -57,6 +57,19 @@ hobbies:
 
 ---
 
+## GitHub Stats
+
+<p>
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=rogerrrmalcolm&amp;hide_title=true&amp;hide_border=true&amp;border_radius=24&amp;bg_color=22252D&amp;text_color=E9C76A&amp;disable_animations=true&amp;show_icons=true&amp;icon_color=C47AE4&amp;ring_color=73AFF0&amp;card_width=450" width="368" alt="GitHub stats for Roger Malcolm, including stars, commits, pull requests, issues, and repositories contributed to" />
+  <img src="https://streak-stats.demolab.com/?user=rogerrrmalcolm&amp;hide_border=true&amp;border_radius=27&amp;background=22252D&amp;ring=73AFF0&amp;fire=73AFF0&amp;sideNums=73AFF0&amp;sideLabels=73AFF0&amp;currStreakNum=C47AE4&amp;currStreakLabel=C47AE4&amp;dates=E9C76A&amp;stroke=B4BBC6&amp;timezone=America%2FToronto&amp;disable_animations=true" width="406" alt="GitHub contribution totals, current streak, and longest streak for Roger Malcolm" />
+</p>
+
+<p>
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rogerrrmalcolm&amp;hide_title=true&amp;hide_border=true&amp;border_radius=24&amp;bg_color=22252D&amp;text_color=E9C76A&amp;disable_animations=true&amp;layout=compact&amp;langs_count=10&amp;card_width=360" width="320" alt="Most-used languages by code size across Roger Malcolm&#39;s public GitHub repositories" />
+</p>
+
+---
+
 ## Tech Stack
 
 <div align="center">
