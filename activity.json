@@ -1,17 +1,16 @@
 {
   "user": "rogerrrmalcolm",
-  "start": "2026-11-23",
-  "end": "2026-12-20",
+  "start": "2026-11-24",
+  "end": "2026-12-21",
   "timezone": "UTC",
   "source": "https://api.github.com/users/rogerrrmalcolm/events/public",
   "limited_to_available_events": false,
-  "total_events": 32,
+  "total_events": 29,
   "rows": [
     {
       "string": "e",
       "label": "pushes",
       "days": [
-        3,
         7,
         3,
         2,
@@ -38,9 +37,10 @@
         0,
         0,
         0,
+        0,
         0
       ],
-      "total": 20
+      "total": 17
     },
     {
       "string": "B",
@@ -48,7 +48,6 @@
       "days": [
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -67,6 +66,7 @@
         0,
         0,
         2,
+        0,
         0,
         0,
         0,
@@ -153,7 +153,6 @@
       "days": [
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -172,6 +171,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
