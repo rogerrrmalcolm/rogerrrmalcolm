@@ -1,7 +1,7 @@
 {
   "user": "rogerrrmalcolm",
-  "start": "2026-12-03",
-  "end": "2026-12-30",
+  "start": "2026-12-04",
+  "end": "2026-12-31",
   "timezone": "UTC",
   "source": "https://api.github.com/users/rogerrrmalcolm/events/public",
   "limited_to_available_events": false,
@@ -13,7 +13,6 @@
       "days": [
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -22,6 +21,7 @@
         0,
         0,
         2,
+        0,
         0,
         0,
         0,
@@ -48,7 +48,6 @@
       "days": [
         0,
         0,
-        0,
         2,
         0,
         0,
@@ -65,6 +64,7 @@
         0,
         0,
         2,
+        0,
         0,
         0,
         0,
@@ -153,7 +153,6 @@
       "days": [
         0,
         0,
-        0,
         1,
         0,
         0,
@@ -162,6 +161,7 @@
         0,
         0,
         1,
+        0,
         0,
         0,
         0,
